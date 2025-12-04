@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.MessageController"
+            style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);"
+            prefWidth="400" prefHeight="600">
+
+    <VBox spacing="10" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10">
+        <Label text="Mes messages"
+               style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;"/>
+        <ListView fx:id="conversationList" prefHeight="550"/>
+    </VBox>
+</AnchorPane>

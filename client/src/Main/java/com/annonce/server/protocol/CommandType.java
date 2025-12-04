@@ -1,0 +1,18 @@
+package com.annonce.server.protocol;
+
+public enum CommandType {
+    PING,
+    LIST_ANNONCES,
+    CREATE_ANNONCE,
+    UPDATE_ANNONCE,
+    DELETE_ANNONCE,
+    LIST_CATEGORIES,
+    LIST_TYPES,
+    LOGIN,
+    REGISTER_USER,
+    REPORT_ANNONCE,
+    LIST_REPORTS,
+    SEND_MESSAGE,
+    LIST_MESSAGES,
+    LIST_NOTIFICATIONS
+}

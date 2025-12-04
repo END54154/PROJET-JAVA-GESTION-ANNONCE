@@ -1,0 +1,103 @@
+/* ==============================================
+   Style général de la racine
+============================================== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #f9f9f9;
+    -fx-padding: 10;
+}
+
+/* ==============================================
+   Labels
+============================================== */
+.label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333333;
+}
+
+/* ==============================================
+   TextField et TextArea
+============================================== */
+.text-field, .text-area {
+    -fx-padding: 8px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-border-color: #cccccc;
+    -fx-background-color: #ffffff;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #0099cc;
+    -fx-effect: dropshadow(two-pass-box, rgba(0,153,204,0.3), 4, 0, 0, 2);
+}
+
+/* ==============================================
+   Buttons
+============================================== */
+.button {
+    -fx-background-color: #0099cc;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s ease;
+}
+
+.button:hover {
+    -fx-background-color: #0077a3;
+}
+
+/* ==============================================
+   TableView
+============================================== */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dddddd;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f0f0f0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-size: 35px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-font-weight: bold;
+}
+
+/* ==============================================
+   HBox top (barre d'action)
+============================================== */
+.hbox {
+    -fx-background-color: #eeeeee;
+    -fx-padding: 10;
+    -fx-spacing: 10;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* ==============================================
+   Fenêtre modale AnnonceForm
+============================================== */
+.dialog-pane {
+    -fx-background-color: #ffffff;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 20;
+}
+
+/* ==============================================
+   Scrollbars (facultatif)
+============================================== */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}

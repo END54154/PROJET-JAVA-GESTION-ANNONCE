@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.DashboardController"
+            prefWidth="900" prefHeight="600"
+            style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);">
+
+    <!-- Menu latéral -->
+    <left>
+        <VBox fx:id="sideMenu" spacing="20" prefWidth="200" style="-fx-background-color: rgba(0,0,0,0.2);">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="🏠 Dashboard" textFill="white">
+                <font><Font size="20"/></font>
+            </Label>
+
+            <Button fx:id="homeBtn" text="Home" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button fx:id="myAdsBtn" text="Mes annonces" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button fx:id="messagesBtn" text="Messages" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button fx:id="notificationsBtn" text="Notifications" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button fx:id="profileBtn" text="Profil" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button fx:id="logoutBtn" text="Déconnexion" maxWidth="Infinity" style="-fx-background-color: #0F2D47; -fx-text-fill: white;"/>
+        </VBox>
+    </left>
+
+    <!-- Zone centrale dynamique -->
+    <center>
+        <StackPane fx:id="mainContent" style="-fx-background-color: rgba(255,255,255,0.1); -fx-padding: 20;">
+            <!-- Les contenus dynamiques seront chargés par le controller -->
+        </StackPane>
+    </center>
+
+</BorderPane>

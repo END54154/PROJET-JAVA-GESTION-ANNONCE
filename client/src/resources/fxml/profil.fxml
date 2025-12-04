@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.ImageView?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.ProfileController"
+      spacing="15" padding="20"
+      style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);">
+
+    <Label text="Profil Utilisateur"
+           style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight:bold;"/>
+
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <ImageView fx:id="profileImage" fitHeight="100" fitWidth="100"
+                   style="-fx-background-color: white; -fx-border-radius: 50; -fx-background-radius: 50;"/>
+        <Button text="Changer photo" fx:id="changePhotoBtn"/>
+    </HBox>
+
+    <Label text="Nom :" style="-fx-text-fill: white;"/>
+    <TextField fx:id="nameField" promptText="Nom"/>
+
+    <Label text="Email :" style="-fx-text-fill: white;"/>
+    <TextField fx:id="emailField" promptText="Email"/>
+
+    <Label text="Mot de passe :" style="-fx-text-fill: white;"/>
+    <PasswordField fx:id="passwordField" promptText="Mot de passe"/>
+
+    <Label text="Confirmer mot de passe :" style="-fx-text-fill: white;"/>
+    <PasswordField fx:id="confirmPasswordField" promptText="Confirmer mot de passe"/>
+
+    <Button text="Sauvegarder" fx:id="saveBtn" prefHeight="40"/>
+</VBox>

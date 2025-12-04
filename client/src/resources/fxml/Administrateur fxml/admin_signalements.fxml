@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.AdminController"
+      spacing="15" padding="20"
+      style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);">
+
+    <Label text="Modération / Signalements"
+           style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight:bold;"/>
+    
+    <ListView fx:id="reportList" prefHeight="350"/>
+
+    <HBox spacing="10">
+        <Button text="Ignorer" fx:id="ignoreBtn"/>
+        <Button text="Supprimer annonce" fx:id="deleteAnnonceBtn"/>
+        <Button text="Bloquer utilisateur" fx:id="blockUserBtn"/>
+    </HBox>
+</VBox>

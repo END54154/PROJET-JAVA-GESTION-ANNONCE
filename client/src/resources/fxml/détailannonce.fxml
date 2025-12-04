@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.AnnonceDetailController"
+            style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);">
+
+    <center>
+        <VBox spacing="15" alignment="TOP_CENTER">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <!-- Image annonce -->
+            <ImageView fx:id="adImage" fitWidth="400" fitHeight="250" preserveRatio="true"/>
+
+            <!-- Infos annonce -->
+            <VBox spacing="10">
+                <Label fx:id="adTitle" style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: white;"/>
+                <Label fx:id="adPrice" style="-fx-font-size: 18; -fx-text-fill: #0F2D47; -fx-font-weight: bold;"/>
+                <Label fx:id="adCategory" style="-fx-font-size: 14; -fx-text-fill: white;"/>
+                <TextArea fx:id="adDescription" wrapText="true" editable="false"
+                          style="-fx-control-inner-background: rgba(255,255,255,0.9); -fx-background-radius: 8;"/>
+            </VBox>
+
+            <!-- Boutons d'action -->
+            <HBox spacing="15">
+                <Button fx:id="contactBtn" text="Contacter l'annonceur"
+                        style="-fx-background-color: #0F2D47; -fx-text-fill: white; -fx-background-radius: 5;"/>
+                <Button fx:id="modifyBtn" text="Modifier"
+                        style="-fx-background-color: #0F2D47; -fx-text-fill: white; -fx-background-radius: 5;"/>
+                <Button fx:id="reportBtn" text="Signaler"
+                        style="-fx-background-color: red; -fx-text-fill: white; -fx-background-radius: 5;"/>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

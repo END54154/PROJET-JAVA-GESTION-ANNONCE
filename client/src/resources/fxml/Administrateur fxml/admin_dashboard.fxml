@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.AdminController"
+      spacing="20" padding="20"
+      style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);"
+      prefWidth="500" prefHeight="400">
+
+    <Label text="Tableau de bord Admin"
+           style="-fx-text-fill: white; -fx-font-size: 22; -fx-font-weight: bold;"/>
+
+    <HBox spacing="20">
+        <VBox spacing="10" style="-fx-background-color: rgba(0,0,0,0.2); -fx-padding:15; -fx-background-radius:10;">
+            <Label text="Utilisateurs" style="-fx-text-fill: white; -fx-font-size:16;"/>
+            <Label fx:id="nbUsersLabel" text="0" style="-fx-text-fill: white; -fx-font-size:18; -fx-font-weight:bold;"/>
+        </VBox>
+        <VBox spacing="10" style="-fx-background-color: rgba(0,0,0,0.2); -fx-padding:15; -fx-background-radius:10;">
+            <Label text="Annonces" style="-fx-text-fill: white; -fx-font-size:16;"/>
+            <Label fx:id="nbAnnoncesLabel" text="0" style="-fx-text-fill: white; -fx-font-size:18; -fx-font-weight:bold;"/>
+        </VBox>
+        <VBox spacing="10" style="-fx-background-color: rgba(0,0,0,0.2); -fx-padding:15; -fx-background-radius:10;">
+            <Label text="Signalements" style="-fx-text-fill: white; -fx-font-size:16;"/>
+            <Label fx:id="nbReportsLabel" text="0" style="-fx-text-fill: white; -fx-font-size:18; -fx-font-weight:bold;"/>
+        </VBox>
+    </HBox>
+</VBox>

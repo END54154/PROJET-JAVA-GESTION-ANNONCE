@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.HomeController"
+            style="-fx-background-color: transparent;">
+
+    <!-- Barre de recherche et filtres -->
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <HBox spacing="10">
+                <TextField fx:id="searchField" promptText="Rechercher..." HBox.hgrow="ALWAYS"
+                           style="-fx-background-radius:5; -fx-border-radius:5;"/>
+                <ComboBox fx:id="categoryCombo" promptText="Catégorie"/>
+                <ComboBox fx:id="typeCombo" promptText="Type"/>
+                <Button fx:id="searchBtn" text="Rechercher"
+                        style="-fx-background-color: #0F2D47; -fx-text-fill: white; -fx-background-radius:5;"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <!-- Grille des annonces -->
+    <center>
+        <ScrollPane fitToWidth="true">
+            <TilePane fx:id="adsGrid" hgap="15" vgap="15" prefColumns="3">
+                <padding>
+                    <Insets top="15" right="15" bottom="15" left="15"/>
+                </padding>
+            </TilePane>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

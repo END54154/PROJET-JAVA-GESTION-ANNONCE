@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.AdminController"
+      spacing="15" padding="20"
+      style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);">
+
+    <Label text="Gestion des catégories" style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight:bold;"/>
+    
+    <HBox spacing="10">
+        <TextField fx:id="newCategoryField" promptText="Nouvelle catégorie" HBox.hgrow="ALWAYS"/>
+        <Button text="Ajouter" fx:id="addCategoryBtn"/>
+    </HBox>
+
+    <ListView fx:id="categoryList" prefHeight="300"/>
+    <HBox spacing="10">
+        <Button text="Modifier" fx:id="editCategoryBtn"/>
+        <Button text="Supprimer" fx:id="deleteCategoryBtn"/>
+    </HBox>
+</VBox>

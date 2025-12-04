@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.CreateAnnonceController"
+            style="-fx-background-color: linear-gradient(to bottom, #8FC1C9, #5BA0B0);">
+    <content>
+        <VBox spacing="15" alignment="TOP_CENTER">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="Créer une annonce"
+                   style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+            <TextField fx:id="titleField" promptText="Titre de l'annonce"
+                       style="-fx-background-radius:5; -fx-border-radius:5;"/>
+            <TextArea fx:id="descriptionArea" promptText="Description"
+                      wrapText="true"
+                      style="-fx-background-radius:5; -fx-border-radius:5;"/>
+            <TextField fx:id="priceField" promptText="Prix (CFA)"
+                       style="-fx-background-radius:5; -fx-border-radius:5;"/>
+            <ComboBox fx:id="categoryCombo" promptText="Catégorie"/>
+            <ComboBox fx:id="typeCombo" promptText="Type d'annonce"/>
+            
+            <HBox spacing="10">
+                <TextField fx:id="imageField" promptText="URL de l'image"
+                           HBox.hgrow="ALWAYS"
+                           style="-fx-background-radius:5; -fx-border-radius:5;"/>
+                <Button fx:id="chooseImageBtn" text="Parcourir"
+                        style="-fx-background-color: #0F2D47; -fx-text-fill: white; -fx-background-radius:5;"/>
+            </HBox>
+
+            <Button fx:id="createBtn" text="Créer l'annonce"
+                    style="-fx-background-color: #0F2D47; -fx-text-fill: white; -fx-background-radius:5; -fx-font-weight: bold;"/>
+        </VBox>
+    </content>
+</ScrollPane>

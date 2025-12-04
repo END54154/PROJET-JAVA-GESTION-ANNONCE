@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.annonce.client.MainController">
+    <top>
+        <HBox spacing="10">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <Label text="Annonces" styleClass="title"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Button text="Actualiser" fx:id="refreshButton" onAction="#onRefresh"/>
+            <Button text="Reporter" fx:id="reportButton" onAction="#onReport"/>
+            <Button text="Signalements" fx:id="reportsAdminButton" onAction="#onListReports"/>
+            <Button text="Nouvelle" fx:id="addButton" onAction="#onAdd"/>
+            <Button text="Modifier" fx:id="editButton" onAction="#onEdit"/>
+            <Button text="Supprimer" fx:id="deleteButton" onAction="#onDelete"/>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="annonceTable">
+            <columns>
+                <TableColumn fx:id="colTitre" text="Titre" prefWidth="200"/>
+                <TableColumn fx:id="colCategorie" text="Catégorie" prefWidth="140"/>
+                <TableColumn fx:id="colType" text="Type" prefWidth="120"/>
+                <TableColumn fx:id="colPrix" text="Prix" prefWidth="100"/>
+                <TableColumn fx:id="colDatePub" text="Publication" prefWidth="140"/>
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
